@@ -20,6 +20,7 @@ Plants are defined in `PLANTS_CONFIG`:
 | Croton (קרוטון) | 5 days | 9 days | Keep substrate lightly moist, avoid AC drafts |
 | Snake Plant (סנסוויריה) | 18 days | 35 days | Let the mix dry completely to the bottom |
 | Mammillaria Cactus (קקטוס ממילריה) | 18 days | 35 days | Dry out fully, empty drainage water |
+| Aeonium haworthii (איאוניום האוורתי) | 28 days | 14 days | Water only when dry; summer-dormant, so water less in summer and avoid water on the rosette |
 
 > **Keep plant name keys stable.** Watering history is matched by the task title (`🪴 השקיה: <name>`). Renaming a key resets that plant's schedule to today, because its past completions are no longer found.
 
